@@ -1,0 +1,61 @@
+pharmacy_id,pharmacy_type,region
+PHM200000,Mail-Order,Northeast
+PHM200001,Retail Chain,West
+PHM200002,Independent,West
+PHM200003,Independent,Northeast
+PHM200004,Mail-Order,West
+PHM200005,Independent,Northeast
+PHM200006,Retail Chain,Midwest
+PHM200007,Independent,Northeast
+PHM200008,Retail Chain,South
+PHM200009,Retail Chain,Midwest
+PHM200010,Independent,Midwest
+PHM200011,Retail Chain,South
+PHM200012,Retail Chain,West
+PHM200013,Retail Chain,West
+PHM200014,Retail Chain,Northeast
+PHM200015,Retail Chain,Midwest
+PHM200016,Retail Chain,Midwest
+PHM200017,Independent,South
+PHM200018,Retail Chain,Midwest
+PHM200019,Specialty,West
+PHM200020,Specialty,West
+PHM200021,Independent,West
+PHM200022,Retail Chain,Midwest
+PHM200023,Independent,South
+PHM200024,Mail-Order,West
+PHM200025,Independent,South
+PHM200026,Mail-Order,Midwest
+PHM200027,Independent,South
+PHM200028,Independent,South
+PHM200029,Retail Chain,Northeast
+PHM200030,Mail-Order,West
+PHM200031,Retail Chain,Northeast
+PHM200032,Independent,Northeast
+PHM200033,Mail-Order,West
+PHM200034,Retail Chain,Midwest
+PHM200035,Independent,South
+PHM200036,Retail Chain,Midwest
+PHM200037,Mail-Order,South
+PHM200038,Retail Chain,Northeast
+PHM200039,Specialty,Midwest
+PHM200040,Retail Chain,Northeast
+PHM200041,Specialty,Midwest
+PHM200042,Mail-Order,West
+PHM200043,Independent,West
+PHM200044,Mail-Order,South
+PHM200045,Mail-Order,West
+PHM200046,Specialty,Midwest
+PHM200047,Retail Chain,South
+PHM200048,Independent,Northeast
+PHM200049,Retail Chain,South
+PHM200050,Independent,Midwest
+PHM200051,Retail Chain,West
+PHM200052,Independent,Northeast
+PHM200053,Independent,Midwest
+PHM200054,Independent,West
+PHM200055,Independent,West
+PHM200056,Mail-Order,South
+PHM200057,Mail-Order,Northeast
+PHM200058,Independent,South
+PHM200059,Independent,West

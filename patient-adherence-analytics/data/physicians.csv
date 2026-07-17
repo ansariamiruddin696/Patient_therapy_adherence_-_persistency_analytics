@@ -1,0 +1,121 @@
+physician_id,specialty,region,years_experience,digital_engagement_score
+PHY100000,Endocrinology,South,5,0.89
+PHY100001,Rheumatology,Midwest,20,0.89
+PHY100002,Pulmonology,Midwest,4,0.52
+PHY100003,Cardiology,South,23,0.32
+PHY100004,Cardiology,West,22,0.77
+PHY100005,Primary Care,Midwest,3,0.66
+PHY100006,Endocrinology,Northeast,26,0.37
+PHY100007,Rheumatology,West,15,0.09
+PHY100008,Oncology,Midwest,27,0.75
+PHY100009,Endocrinology,Midwest,2,0.26
+PHY100010,Pulmonology,Midwest,7,0.94
+PHY100011,Primary Care,Midwest,17,0.24
+PHY100012,Rheumatology,Northeast,7,0.12
+PHY100013,Rheumatology,Midwest,12,0.83
+PHY100014,Rheumatology,West,23,0.15
+PHY100015,Rheumatology,South,5,0.18
+PHY100016,Pulmonology,Midwest,24,0.6
+PHY100017,Endocrinology,Northeast,4,0.87
+PHY100018,Primary Care,South,6,0.2
+PHY100019,Cardiology,South,20,0.31
+PHY100020,Pulmonology,West,27,0.78
+PHY100021,Cardiology,Northeast,6,0.97
+PHY100022,Oncology,South,11,0.5
+PHY100023,Primary Care,South,32,0.14
+PHY100024,Rheumatology,West,34,0.01
+PHY100025,Pulmonology,West,20,0.23
+PHY100026,Cardiology,Northeast,16,0.13
+PHY100027,Rheumatology,Northeast,12,0.68
+PHY100028,Pulmonology,West,21,0.12
+PHY100029,Cardiology,Northeast,21,0.51
+PHY100030,Cardiology,West,11,0.69
+PHY100031,Oncology,South,1,0.58
+PHY100032,Endocrinology,West,6,0.2
+PHY100033,Pulmonology,South,33,0.8
+PHY100034,Primary Care,South,15,0.72
+PHY100035,Endocrinology,Midwest,17,0.74
+PHY100036,Primary Care,Northeast,16,0.13
+PHY100037,Rheumatology,Midwest,27,0.12
+PHY100038,Oncology,Midwest,3,0.93
+PHY100039,Pulmonology,West,3,0.4
+PHY100040,Endocrinology,West,10,0.3
+PHY100041,Rheumatology,Midwest,17,0.49
+PHY100042,Rheumatology,South,23,0.66
+PHY100043,Cardiology,South,17,0.96
+PHY100044,Endocrinology,South,15,0.29
+PHY100045,Primary Care,West,32,0.92
+PHY100046,Cardiology,South,6,0.02
+PHY100047,Primary Care,Northeast,20,0.56
+PHY100048,Rheumatology,South,19,0.63
+PHY100049,Rheumatology,Northeast,17,0.11
+PHY100050,Rheumatology,Northeast,28,0.14
+PHY100051,Oncology,Northeast,10,0.42
+PHY100052,Cardiology,West,33,0.97
+PHY100053,Cardiology,Midwest,12,0.6
+PHY100054,Cardiology,Midwest,19,0.93
+PHY100055,Endocrinology,South,18,0.8
+PHY100056,Pulmonology,Midwest,29,0.47
+PHY100057,Endocrinology,Northeast,15,0.78
+PHY100058,Rheumatology,West,10,0.02
+PHY100059,Rheumatology,Midwest,1,0.11
+PHY100060,Primary Care,West,13,0.83
+PHY100061,Rheumatology,Northeast,29,0.8
+PHY100062,Cardiology,South,1,0.23
+PHY100063,Primary Care,Midwest,31,0.53
+PHY100064,Cardiology,South,19,0.61
+PHY100065,Oncology,South,5,0.87
+PHY100066,Primary Care,Northeast,11,0.6
+PHY100067,Cardiology,South,19,0.41
+PHY100068,Endocrinology,Northeast,11,0.37
+PHY100069,Cardiology,South,4,0.43
+PHY100070,Rheumatology,Midwest,23,0.65
+PHY100071,Oncology,Midwest,23,0.87
+PHY100072,Cardiology,Midwest,5,0.45
+PHY100073,Endocrinology,South,10,0.25
+PHY100074,Rheumatology,West,9,0.24
+PHY100075,Cardiology,Northeast,23,0.75
+PHY100076,Oncology,South,25,0.82
+PHY100077,Oncology,Northeast,25,0.11
+PHY100078,Pulmonology,South,32,0.07
+PHY100079,Rheumatology,West,27,0.59
+PHY100080,Primary Care,South,11,0.15
+PHY100081,Cardiology,West,4,0.82
+PHY100082,Endocrinology,South,21,0.31
+PHY100083,Rheumatology,Midwest,32,0.14
+PHY100084,Pulmonology,South,34,0.92
+PHY100085,Rheumatology,South,8,0.17
+PHY100086,Endocrinology,West,9,0.28
+PHY100087,Oncology,West,2,0.15
+PHY100088,Rheumatology,South,5,0.12
+PHY100089,Rheumatology,West,19,0.02
+PHY100090,Cardiology,South,19,0.06
+PHY100091,Rheumatology,Midwest,13,0.17
+PHY100092,Primary Care,West,11,0.05
+PHY100093,Cardiology,South,29,0.59
+PHY100094,Primary Care,Midwest,16,0.68
+PHY100095,Oncology,South,28,0.39
+PHY100096,Oncology,Northeast,33,0.32
+PHY100097,Rheumatology,Northeast,11,0.5
+PHY100098,Pulmonology,South,7,0.88
+PHY100099,Endocrinology,West,33,0.85
+PHY100100,Rheumatology,Northeast,22,0.04
+PHY100101,Oncology,South,10,0.18
+PHY100102,Rheumatology,Midwest,22,0.24
+PHY100103,Endocrinology,Northeast,18,0.25
+PHY100104,Rheumatology,Midwest,31,0.57
+PHY100105,Rheumatology,South,9,0.42
+PHY100106,Rheumatology,West,34,0.05
+PHY100107,Pulmonology,Midwest,32,0.37
+PHY100108,Cardiology,Midwest,7,0.52
+PHY100109,Rheumatology,Northeast,6,0.1
+PHY100110,Oncology,South,19,0.83
+PHY100111,Rheumatology,West,2,0.05
+PHY100112,Pulmonology,Northeast,11,0.92
+PHY100113,Cardiology,West,15,0.1
+PHY100114,Pulmonology,South,33,0.84
+PHY100115,Pulmonology,Midwest,34,0.9
+PHY100116,Endocrinology,Midwest,6,0.98
+PHY100117,Endocrinology,South,31,0.8
+PHY100118,Oncology,South,4,0.78
+PHY100119,Endocrinology,Midwest,26,0.64
